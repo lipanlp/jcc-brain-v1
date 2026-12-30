@@ -1,0 +1,40 @@
+{
+  "lineup_list": [
+    {
+      "id": "1",
+      "quality": "S",
+      "sortID": "1",
+      "lineupauthor_data": {
+        "name": "示例作者1"
+      },
+      "detail": {
+        "line_name": "测试阵容1",
+        "hero_location": [
+          {
+            "hero_id": "11001",
+            "location": "1,2",
+            "equipment_id": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "quality": "S",
+      "sortID": "2",
+      "lineupauthor_data": {
+        "name": "示例作者2"
+      },
+      "detail": {
+        "line_name": "测试阵容2",
+        "hero_location": [
+          {
+            "hero_id": "11002",
+            "location": "1,2",
+            "equipment_id": []
+          }
+        ]
+      }
+    }
+  ]
+}

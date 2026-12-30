@@ -1,0 +1,466 @@
+[
+  {
+    "image": "slot1.jpg",
+    "recorded_shot": {
+      "slot": 1,
+      "name": "玩家01",
+      "round": "4-3",
+      "t": 1.87,
+      "traits": [
+        {
+          "name": "主宰",
+          "count": 4,
+          "active": false,
+          "next": null
+        },
+        {
+          "name": "猎人",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "峡谷野怪",
+          "count": 2,
+          "active": false,
+          "next": 3
+        },
+        {
+          "name": "重装战士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "魔女",
+          "count": 1,
+          "active": false,
+          "next": 3
+        },
+        {
+          "name": "日蚀骑士",
+          "count": 1,
+          "active": false,
+          "next": 3
+        },
+        {
+          "name": "花仙子",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "野兽之灵",
+          "count": 1,
+          "active": false,
+          "next": 2
+        }
+      ],
+      "level": 6,
+      "board": [],
+      "bench": [],
+      "source": "active"
+    }
+  },
+  {
+    "image": "slot2.jpg",
+    "recorded_shot": {
+      "slot": 2,
+      "name": "玩家04",
+      "round": "4-3",
+      "t": 2.28,
+      "traits": [
+        {
+          "name": "大元素使",
+          "count": 1,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "灵魂莲华",
+          "count": 6,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "野兽之灵",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "魔战士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "主宰",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "裁决使",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "召唤师",
+          "count": 1,
+          "active": false,
+          "next": 2
+        }
+      ],
+      "level": 7,
+      "board": [],
+      "bench": [],
+      "source": "active"
+    }
+  },
+  {
+    "image": "slot3.jpg",
+    "recorded_shot": {
+      "slot": 3,
+      "name": "玩家15",
+      "round": "4-3",
+      "t": 3.025,
+      "traits": [
+        {
+          "name": "大元素使",
+          "count": 1,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "灵魂莲华",
+          "count": 6,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "野兽之灵",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "法师",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "魔战士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "主宰",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "裁决使",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "召唤师",
+          "count": 1,
+          "active": false,
+          "next": 2
+        }
+      ],
+      "level": 6,
+      "board": [],
+      "bench": [],
+      "source": "active"
+    }
+  },
+  {
+    "image": "slot4.jpg",
+    "recorded_shot": {
+      "slot": 4,
+      "name": "玩家07",
+      "round": "4-3",
+      "t": 3.428,
+      "traits": [
+        {
+          "name": "日蚀骑士",
+          "count": 3,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "永恒之森",
+          "count": 3,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "护卫",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "迅捷射手",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "主宰",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "花仙子",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "法师",
+          "count": 1,
+          "active": false,
+          "next": 2
+        }
+      ],
+      "level": 6,
+      "board": [
+        {
+          "name": "?1",
+          "star": 2,
+          "zone": "board",
+          "slot": null,
+          "x": 0.558,
+          "y": 0.109,
+          "items": []
+        },
+        {
+          "name": "?2",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.609,
+          "y": 0.129,
+          "items": []
+        },
+        {
+          "name": "?3",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.654,
+          "y": 0.261,
+          "items": []
+        },
+        {
+          "name": "?4",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.42,
+          "y": 0.276,
+          "items": []
+        },
+        {
+          "name": "?5",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.594,
+          "y": 0.284,
+          "items": []
+        }
+      ],
+      "bench": [],
+      "source": "active"
+    }
+  },
+  {
+    "image": "slot5.jpg",
+    "recorded_shot": {
+      "slot": 5,
+      "name": "玩家12",
+      "round": "4-3",
+      "t": 3.848,
+      "traits": [
+        {
+          "name": "日蚀骑士",
+          "count": 3,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "主宰",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "迅捷射手",
+          "count": 2,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "重装战士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "护卫",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "灵魂莲华",
+          "count": 1,
+          "active": false,
+          "next": 3
+        },
+        {
+          "name": "月蚀骑士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "狂战士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        }
+      ],
+      "level": 6,
+      "board": [
+        {
+          "name": "?1",
+          "star": 2,
+          "zone": "board",
+          "slot": null,
+          "x": 0.608,
+          "y": 0.132,
+          "items": []
+        },
+        {
+          "name": "?2",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.561,
+          "y": 0.23,
+          "items": []
+        },
+        {
+          "name": "?3",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.478,
+          "y": 0.277,
+          "items": []
+        },
+        {
+          "name": "?4",
+          "star": 1,
+          "zone": "board",
+          "slot": null,
+          "x": 0.707,
+          "y": 0.28,
+          "items": []
+        },
+        {
+          "name": "?5",
+          "star": 2,
+          "zone": "board",
+          "slot": null,
+          "x": 0.536,
+          "y": 0.281,
+          "items": []
+        }
+      ],
+      "bench": [],
+      "source": "active"
+    }
+  },
+  {
+    "image": "slot6.jpg",
+    "recorded_shot": {
+      "slot": 6,
+      "name": "玩家11",
+      "round": "4-3",
+      "t": 4.632,
+      "traits": [
+        {
+          "name": "大元素使",
+          "count": 1,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "永恒之森",
+          "count": 7,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "迅捷射手",
+          "count": 3,
+          "active": true,
+          "next": null
+        },
+        {
+          "name": "重装战士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "护卫",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "月蚀骑士",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "召唤师",
+          "count": 1,
+          "active": false,
+          "next": 2
+        },
+        {
+          "name": "花仙子",
+          "count": 1,
+          "active": false,
+          "next": 2
+        }
+      ],
+      "level": 7,
+      "board": [],
+      "bench": [],
+      "source": "active"
+    }
+  }
+]
